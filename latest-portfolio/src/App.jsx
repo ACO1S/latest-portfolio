@@ -40,54 +40,18 @@ const portfolio = {
   ],
 
   competitions: [
-    {
-      number: "01",
-      title: "SEMICOLON",
-      image: "/competition-01.jpg",
-    },
-    {
-      number: "02",
-      title: "IRCITE 2024",
-      image: "/competition-02.jpg",
-    },
-    {
-      number: "03",
-      title: "IRCITE 2024",
-      image: "/competition-03.jpg",
-    },
-    {
-      number: "04",
-      title: "GDGoC-HAU",
-      image: "/competition-04.jpg",
-    },
+    { number: "01", title: "SEMICOLON", image: "/competition-01.jpg" },
+    { number: "02", title: "IRCITE 2024", image: "/competition-02.jpg" },
+    { number: "03", title: "IRCITE 2024", image: "/competition-03.jpg" },
+    { number: "04", title: "GDGoC-HAU", image: "/competition-04.jpg" },
   ],
 
   certifications: [
-    {
-      number: "01",
-      title: "CYBERSEC",
-      image: "/c1.webp",
-    },
-    {
-      number: "02",
-      title: "PICCoN",
-      image: "/c2.webp",
-    },
-    {
-      number: "03",
-      title: "CYBERSEC",
-      image: "/c3.webp",
-    },
-    {
-      number: "04",
-      title: "DICT",
-      image: "/c4.webp",
-    },
-    {
-      number: "05",
-      title: "COURSERA",
-      image: "/c5.webp",
-    },
+    { number: "01", title: "CYBERSEC", image: "/c1.webp" },
+    { number: "02", title: "PICCoN", image: "/c2.webp" },
+    { number: "03", title: "CYBERSEC", image: "/c3.webp" },
+    { number: "04", title: "DICT", image: "/c4.webp" },
+    { number: "05", title: "COURSERA", image: "/c5.webp" },
   ],
 
   skills: [
@@ -109,31 +73,11 @@ const portfolio = {
   ],
 
   experience: [
-    {
-      number: "01",
-      company: "OUR LADY OF FATIMA",
-      image: "/e1.webp",
-    },
-    {
-      number: "02",
-      company: "Loelskie Photography",
-      image: "/e2.webp",
-    },
-    {
-      number: "03",
-      company: "Presas Production",
-      image: "/e3.webp",
-    },
-    {
-      number: "04",
-      company: "PSAS / Student Affairs",
-      image: "/e4.webp",
-    },
-    {
-      number: "05",
-      company: "Vector Tech Capital LLC",
-      image: "/e5.webp",
-    },
+    { number: "01", company: "OUR LADY OF FATIMA", image: "/e1.webp" },
+    { number: "02", company: "Loelskie Photography", image: "/e2.webp" },
+    { number: "03", company: "Presas Production", image: "/e3.webp" },
+    { number: "04", company: "PSAS / Student Affairs", image: "/e4.webp" },
+    { number: "05", company: "Vector Tech Capital LLC", image: "/e5.webp" },
   ],
 
   projects: [
@@ -268,9 +212,7 @@ function App() {
         scale: 1,
       });
 
-      /* =========================================
-         DECORATIVE ANIMATIONS
-      ========================================= */
+      /* DECORATIVE ANIMATIONS */
 
       gsap.to(".floating-disc", {
         rotation: 360,
@@ -295,9 +237,7 @@ function App() {
         ease: "none",
       });
 
-      /* =========================================
-         MAIN SCROLL TIMELINE
-      ========================================= */
+      /* MAIN SCROLL TIMELINE */
 
       const timeline = gsap.timeline({
         defaults: {
@@ -314,9 +254,7 @@ function App() {
         },
       });
 
-      /* =========================================
-         TRANSITION HELPER
-      ========================================= */
+      /* TRANSITION HELPER */
 
       const transition = (
         current,
@@ -353,9 +291,7 @@ function App() {
           );
       };
 
-      /* =========================================
-         01 — INTRO
-      ========================================= */
+      /* 01 — INTRO */
 
       timeline
         .to(".intro-title", {
@@ -387,9 +323,7 @@ function App() {
         )
         .to({}, { duration: 0.4 });
 
-      /* =========================================
-         02 — INTRO TO ABOUT
-      ========================================= */
+      /* 02 — INTRO TO ABOUT */
 
       timeline
         .to(".scene-intro", {
@@ -459,16 +393,9 @@ function App() {
         )
         .to({}, { duration: 0.8 });
 
-      /* =========================================
-         03 — ABOUT TO EDUCATION
-      ========================================= */
+      /* 03 — ABOUT TO EDUCATION */
 
-      transition(
-        ".scene-about",
-        ".scene-education",
-        1,
-        1.4
-      );
+      transition(".scene-about", ".scene-education", 1, 1.4);
 
       timeline
         .fromTo(
@@ -488,9 +415,7 @@ function App() {
         )
         .to({}, { duration: 0.8 });
 
-      /* =========================================
-         04 — EDUCATION TO COMPETITIONS
-      ========================================= */
+      /* 04 — EDUCATION TO COMPETITIONS */
 
       transition(
         ".scene-education",
@@ -519,9 +444,7 @@ function App() {
         )
         .to({}, { duration: 0.8 });
 
-      /* =========================================
-         05 — COMPETITIONS TO CERTIFICATIONS
-      ========================================= */
+      /* 05 — COMPETITIONS TO CERTIFICATIONS */
 
       transition(
         ".scene-competitions",
@@ -550,9 +473,7 @@ function App() {
         )
         .to({}, { duration: 0.8 });
 
-      /* =========================================
-         06 — CERTIFICATIONS TO SKILLS
-      ========================================= */
+      /* 06 — CERTIFICATIONS TO SKILLS */
 
       transition(
         ".scene-certifications",
@@ -581,9 +502,7 @@ function App() {
         )
         .to({}, { duration: 0.9 });
 
-      /* =========================================
-         07 — SKILLS TO EXPERIENCE
-      ========================================= */
+      /* 07 — SKILLS TO EXPERIENCE */
 
       transition(
         ".scene-skills",
@@ -612,9 +531,7 @@ function App() {
         )
         .to({}, { duration: 0.9 });
 
-      /* =========================================
-         08 — EXPERIENCE TO PROJECTS
-      ========================================= */
+      /* 08 — EXPERIENCE TO PROJECTS */
 
       transition(
         ".scene-experience",
@@ -629,13 +546,8 @@ function App() {
         ".project-track",
         {
           x: () => {
-            const track = document.querySelector(
-              ".project-track"
-            );
-
-            const scene = document.querySelector(
-              ".scene-projects"
-            );
+            const track = document.querySelector(".project-track");
+            const scene = document.querySelector(".scene-projects");
 
             if (!track || !scene) return 0;
 
@@ -660,9 +572,7 @@ function App() {
 
       timeline.to({}, { duration: 1.5 });
 
-      /* =========================================
-         09 — PROJECTS TO GRAPHIC DESIGN
-      ========================================= */
+      /* 09 — PROJECTS TO GRAPHIC DESIGN */
 
       transition(
         ".scene-projects",
@@ -689,9 +599,7 @@ function App() {
         )
         .to({}, { duration: 0.9 });
 
-      /* =========================================
-         10 — GRAPHIC DESIGN TO MOTION
-      ========================================= */
+      /* 10 — GRAPHIC DESIGN TO MOTION */
 
       transition(
         ".scene-design",
@@ -718,9 +626,7 @@ function App() {
         )
         .to({}, { duration: 1 });
 
-      /* =========================================
-         11 — MOTION TO END CREDITS
-      ========================================= */
+      /* 11 — MOTION TO END CREDITS */
 
       transition(
         ".scene-video",
@@ -746,9 +652,7 @@ function App() {
         )
         .to({}, { duration: 1.2 });
 
-      /* =========================================
-         BACKGROUND PARALLAX
-      ========================================= */
+      /* BACKGROUND PARALLAX */
 
       gsap.to(".parallax-back", {
         y: -100,
@@ -761,9 +665,7 @@ function App() {
         },
       });
 
-      /* =========================================
-         REFRESH
-      ========================================= */
+      /* REFRESH */
 
       const refresh = () => ScrollTrigger.refresh();
 
@@ -1114,9 +1016,7 @@ function App() {
                 className="project-card"
                 href={project.link}
                 key={project.number}
-                target={
-                  project.link === "#" ? undefined : "_blank"
-                }
+                target="_blank"
                 rel="noreferrer"
                 aria-label={`View ${project.title}`}
               >
