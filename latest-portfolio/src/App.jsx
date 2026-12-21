@@ -1,9 +1,19 @@
+
 import { useLayoutEffect, useRef } from "react";
 import gsap from "gsap";
 import { ScrollTrigger } from "gsap/ScrollTrigger";
 import "./App.css";
 
 gsap.registerPlugin(ScrollTrigger);
+
+/* =========================================
+   ASSET PATH
+========================================= */
+
+const BASE_URL = import.meta.env.BASE_URL;
+
+const asset = (path) =>
+  `${BASE_URL}${path.replace(/^\/+/, "")}`;
 
 /* =========================================
    PORTFOLIO CONTENT
@@ -193,7 +203,7 @@ const portfolio = {
       description:
         "2D animation, animated visuals, and motion-based storytelling.",
       video: "/2D.webm",
-      poster: "2D.webm",
+      poster: "/2D.webm",
       link: "https://drive.google.com/drive/folders/1rfPCv1qm2rbGeU9F3nErroGfOpyVY5eV?usp=sharing",
     },
     {
@@ -825,7 +835,7 @@ function App() {
             <div className="about-photo-wrap">
               <img
                 className="about-photo"
-                src="/portrait.jpg"
+                src={asset("/portrait.jpg")}
                 alt="Portrait of Francois Dungca"
               />
 
@@ -929,7 +939,7 @@ function App() {
               >
                 <div className="gallery-image">
                   <img
-                    src={item.image}
+                    src={asset(item.image)}
                     alt={item.title}
                     loading="lazy"
                   />
@@ -981,7 +991,7 @@ function App() {
               >
                 <div className="gallery-image">
                   <img
-                    src={item.image}
+                    src={asset(item.image)}
                     alt={item.title}
                     loading="lazy"
                   />
@@ -1058,7 +1068,7 @@ function App() {
               >
                 <img
                   className="experience-image"
-                  src={item.image}
+                  src={asset(item.image)}
                   alt={item.company}
                   loading="lazy"
                 />
@@ -1112,7 +1122,7 @@ function App() {
               >
                 <div className="project-cover">
                   <img
-                    src={project.image}
+                    src={asset(project.image)}
                     alt={project.title}
                     loading="lazy"
                   />
@@ -1171,7 +1181,7 @@ function App() {
               >
                 <div className="design-category-image">
                   <img
-                    src={category.image}
+                    src={asset(category.image)}
                     alt={category.title}
                     loading="lazy"
                   />
@@ -1242,8 +1252,8 @@ function App() {
                 >
                   <div className="motion-preview">
                     <video
-                      src={item.video}
-                      poster={item.poster}
+                      src={asset(item.video)}
+                      poster={asset(item.poster)}
                       autoPlay
                       muted
                       loop
